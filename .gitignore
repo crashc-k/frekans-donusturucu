@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+venv/
+build/
+dist/
+*.spec
+*.exe
+*.part.*
+desktop.ini
+*.flac
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.log
